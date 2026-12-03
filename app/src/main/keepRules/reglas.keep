@@ -1,0 +1,8 @@
+# Conservar modelos DTO y APIs de Retrofit (mindicador.cl y microservicios)
+-keep class com.example.textilcircular.data.remote.** { *; }
+-keepclassmembers class com.example.textilcircular.data.remote.** { *; }
+
+# Conservar anotaciones (@SerializedName) y firmas genéricas para Gson/Retrofit
+-keepattributes Signature
+-keepattributes *Annotation*
+-keepattributes Exceptions

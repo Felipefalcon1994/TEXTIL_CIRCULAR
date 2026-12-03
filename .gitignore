@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Logs de crash de la JVM (daemon de Gradle sin memoria)
+hs_err_pid*.log
+replay_pid*.log
+
+# Firma de release (claves privadas)
+*.jks
+*.keystore
+keystore.properties
+
+# Caché del compilador de Kotlin
+.kotlin

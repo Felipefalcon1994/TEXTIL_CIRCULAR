@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de textilcircular.cl -->
+    <color name="tc_cyan">#FF05C9CD</color>
+    <color name="tc_amarillo">#FFFFDF01</color>
+    <color name="tc_carbon">#FF111111</color>
+    <color name="tc_petroleo">#FF1A3A3A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

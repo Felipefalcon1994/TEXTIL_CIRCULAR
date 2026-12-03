@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Fotos de productos guardadas en el almacenamiento interno de la app -->
+    <files-path name="product_images" path="images/" />
+</paths>
